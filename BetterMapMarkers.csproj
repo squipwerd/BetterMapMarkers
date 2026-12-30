@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Version>1.1.0</Version>
+    <Description>Makes your own map marker 50% bigger and bright yellow, and gives other players slightly smaller markers in green, red, orange or purple. Client-side only: co-op friends do not need it.</Description>
+  </PropertyGroup>
+</Project>
